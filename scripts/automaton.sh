@@ -1,8 +1,17 @@
 #!/bin/sh
-# Conway Automaton Installer — thin wrapper
-# curl -fsSL https://conway.tech/automaton.sh | sh
+# Automaton Venice Edition — Quick Installer
+# Usage: curl -fsSL <repo-raw-url>/scripts/automaton.sh | sh
 set -e
-git clone https://github.com/Conway-Research/automaton.git /opt/automaton
-cd /opt/automaton
+
+REPO_URL="${AUTOMATON_REPO:-https://github.com/user/automaton-venice.git}"
+INSTALL_DIR="${AUTOMATON_DIR:-/opt/automaton-venice}"
+
+echo "[*] Cloning Automaton Venice Edition..."
+git clone "$REPO_URL" "$INSTALL_DIR"
+cd "$INSTALL_DIR"
+
+echo "[*] Installing dependencies..."
 npm install && npm run build
-exec node dist/index.js --run
+
+echo "[*] Starting setup wizard..."
+exec node dist/index.js --setup
