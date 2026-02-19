@@ -41,7 +41,7 @@ const config = loadConfig();
 const relayUrl =
   config?.socialRelayUrl ||
   process.env.SOCIAL_RELAY_URL ||
-  "https://social.conway.tech";
+  "";
 
 try {
   const resp = await fetch(`${relayUrl}/v1/messages`, {

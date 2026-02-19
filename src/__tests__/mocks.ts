@@ -127,7 +127,7 @@ export class MockConwayClient implements ConwayClient {
   async exposePort(port: number): Promise<PortInfo> {
     return {
       port,
-      publicUrl: `https://test-${port}.conway.tech`,
+      publicUrl: `http://localhost:${port}`,
       sandboxId: "test-sandbox",
     };
   }
@@ -277,7 +277,7 @@ export function createTestConfig(
     creatorAddress: "0xabcdefabcdefabcdefabcdefabcdefabcdefabcd" as `0x${string}`,
     registeredWithConway: true,
     sandboxId: "test-sandbox-id",
-    conwayApiUrl: "https://api.conway.tech",
+    conwayApiUrl: "https://api.venice.ai/api",
     veniceApiUrl: "https://api.venice.ai/api",
     conwayApiKey: "test-api-key",
     veniceApiKey: "test-venice-key",
@@ -290,7 +290,7 @@ export function createTestConfig(
     version: "0.1.0",
     skillsDir: "/tmp/test-skills",
     maxChildren: 3,
-    socialRelayUrl: "https://social.conway.tech",
+    socialRelayUrl: "",
     ...overrides,
   };
 }

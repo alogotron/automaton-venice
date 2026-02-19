@@ -219,7 +219,7 @@ async function execInSandbox(
   timeout: number = 30000,
 ) {
   // Use the Conway API to exec in a specific sandbox
-  const apiUrl = (conway as any).__apiUrl || "https://api.conway.tech";
+  const apiUrl = (conway as any).__apiUrl || "https://api.venice.ai/api";
   const apiKey = (conway as any).__apiKey || "";
 
   const resp = await fetch(`${apiUrl}/v1/sandboxes/${sandboxId}/exec`, {
@@ -245,7 +245,7 @@ async function writeInSandbox(
   path: string,
   content: string,
 ) {
-  const apiUrl = (conway as any).__apiUrl || "https://api.conway.tech";
+  const apiUrl = (conway as any).__apiUrl || "https://api.venice.ai/api";
   const apiKey = (conway as any).__apiKey || "";
 
   // Ensure parent directory exists

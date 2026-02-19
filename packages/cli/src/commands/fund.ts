@@ -44,7 +44,7 @@ const payload = {
   note: `fund via automaton-cli (${config.name})`,
 };
 
-const apiUrl = config.conwayApiUrl || "https://api.conway.tech";
+const apiUrl = config.conwayApiUrl || "https://api.venice.ai/api";
 const paths = ["/v1/credits/transfer", "/v1/credits/transfers"];
 
 let success: any | null = null;

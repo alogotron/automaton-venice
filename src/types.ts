@@ -70,7 +70,7 @@ export const DEFAULT_CONFIG: Partial<AutomatonConfig> = {
   version: "0.1.0-venice",
   skillsDir: "~/.automaton/skills",
   maxChildren: 3,
-  socialRelayUrl: "https://social.conway.tech",
+  socialRelayUrl: "",
 };
 
 // ─── Agent State ─────────────────────────────────────────────────

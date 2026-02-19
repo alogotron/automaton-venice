@@ -9,3 +9,12 @@ dist/
 *.tgz
 .automaton/wallet.json
 .automaton/state.db
+
+# Security: runtime state & secrets
+.automaton/
+*.env.local
+.env.*
+!.env.example
+*.log
+tmp/
+coverage/

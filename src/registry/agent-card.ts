@@ -41,7 +41,7 @@ export function generateAgentCard(
   if (identity.sandboxId) {
     services.push({
       name: "sandbox",
-      endpoint: `https://${identity.sandboxId}.life.conway.tech`,
+      endpoint: `http://localhost:${identity.sandboxId}`,
     });
   }
 
